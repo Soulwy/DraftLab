@@ -1,0 +1,101 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #e8edf8;
+  background: #080b14;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --bg-main: #080b14;
+  --bg-panel: rgba(17, 24, 42, 0.72);
+  --bg-panel-hover: rgba(24, 34, 57, 0.9);
+  --bg-card: rgba(22, 30, 50, 0.82);
+
+  --border: rgba(130, 155, 210, 0.13);
+  --border-hover: rgba(100, 170, 255, 0.35);
+
+  --text-main: #e8edf8;
+  --text-muted: #8995ad;
+  --text-dim: #65718a;
+
+  --cyan: #45d9ff;
+  --cyan-soft: rgba(69, 217, 255, 0.14);
+  --purple: #a78bfa;
+  --purple-soft: rgba(167, 139, 250, 0.14);
+  --green: #53e0ae;
+  --red: #ff6b91;
+
+  --radius: 16px;
+  --glass-blur: blur(18px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg-main);
+  scrollbar-color: #303d5c #0b1020;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(35, 91, 150, 0.18), transparent 38%),
+    radial-gradient(ellipse at 90% 15%, rgba(103, 65, 175, 0.13), transparent 35%),
+    linear-gradient(135deg, #080b14 0%, #0c1120 55%, #090d19 100%);
+  color: var(--text-main);
+}
+
+body,
+button,
+input {
+  font-family: 'Inter', sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(69, 217, 255, 0.3);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  background: transparent;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+@media (max-width: 800px) {
+  body {
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(35, 91, 150, 0.16), transparent 45%),
+      #080b14;
+  }
+}
