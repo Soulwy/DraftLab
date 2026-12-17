@@ -205,3 +205,13 @@ DraftLab — учебный pet-проект, направленный на ра
 В процессе разработки используются современные инструменты frontend- и backend-разработки, работа с внешними API и интеграция с игровыми данными.
 
 Проект демонстрирует практическое применение React, TypeScript, Node.js, Express и принципов взаимодействия клиентской и серверной частей веб-приложения.
+## Screenshots
+
+### Dashboard
+![DraftLab Dashboard](docs/screenshots/dashboard.png)
+
+### Draft Analysis
+![Draft Analysis](docs/screenshots/draft-analysis.png)
+
+### Live Mode
+![Live Mode](docs/screenshots/live-mode.png)
